@@ -1,0 +1,68 @@
+:root {
+  --bg-page: #f3efe5;
+  --surface-paper: #faf8f2;
+  --surface-secondary: #eae4d8;
+  --text-primary: #292923;
+  --text-secondary: #5f5d54;
+  --text-tertiary: #77756c;
+  --border: #d8d1c4;
+  --accent: #526b55;
+  --accent-text: #faf8f2;
+  --danger: #b66b4d;
+  --milestone: #3e5c6e;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --duration-press: 140ms;
+  --duration-popover: 180ms;
+  --duration-toast: 220ms;
+  --duration-modal: 240ms;
+  --duration-expand: 220ms;
+  --sidebar-w: 232px;
+  --rail-w: 200px;
+  --touch: 44px;
+  --chip-min: 40px;
+  --radius: 8px;
+  --radius-pill: 999px;
+  --focus: 0 0 0 2px var(--bg-page), 0 0 0 4px var(--accent);
+
+  /* Young Serif for titles only. Bricolage Grotesque at regular width/optical size for long text. */
+  --font-display: 'Young Serif', 'Iowan Old Style', 'Palatino Linotype', serif;
+  --font-ui: 'Bricolage Grotesque', 'Source Sans 3', 'Segoe UI', sans-serif;
+  --font-mono: 'Commit Mono', 'IBM Plex Mono', ui-monospace, monospace;
+  --display-size: 46px;
+  --display-tracking: 0.004em;
+  --display-weight: 400;
+  --display-line: 1.1;
+  --h1-size: 34px;
+  --h1-tracking: 0;
+  --h1-line: 1.18;
+  --h2-size: 25px;
+  --h2-tracking: 0;
+  --h2-line: 1.25;
+  --body-large: 17px;
+  --body-size: 17px;
+  --body-line: 1.6;
+  --body-small: 15px;
+  --ui-size: 14px;
+  --ui-weight: 500;
+  --ui-tracking: 0;
+  --caption-size: 12.5px;
+  --caption-tracking: 0;
+  --mono-size: 12px;
+  --mono-large: 14px;
+  --mono-caps-tracking: 0.1em;
+  --logo-size: 33px;
+  --logo-tracking: 0;
+  --bricolage-body: "opsz" 17, "wdth" 100;
+  --bricolage-ui: "opsz" 14, "wdth" 100;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-press: 0ms;
+    --duration-popover: 0ms;
+    --duration-toast: 0ms;
+    --duration-modal: 0ms;
+    --duration-expand: 0ms;
+  }
+}
